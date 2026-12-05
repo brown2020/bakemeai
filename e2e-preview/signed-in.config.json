@@ -1,0 +1,4 @@
+{
+  "loginPath": "/login",
+  "signedInText": "Saved Recipes"
+}
